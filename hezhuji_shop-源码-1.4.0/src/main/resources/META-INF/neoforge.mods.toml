@@ -1,0 +1,23 @@
+modLoader="javafml"
+loaderVersion="[4,)"
+license="MIT"
+
+[[mods]]
+modId="hezhuji_shop"
+version="@VERSION@"
+displayName="Hezhuji Shop"
+description='''Independent server-authoritative system shop and player market with persistent integer points.'''
+
+[[dependencies.hezhuji_shop]]
+modId="neoforge"
+type="required"
+versionRange="[21.1.0,)"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.hezhuji_shop]]
+modId="minecraft"
+type="required"
+versionRange="[1.21.1]"
+ordering="NONE"
+side="BOTH"

@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "hezhuji_shop:item/mario_coin"
+  }
+}

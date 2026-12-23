@@ -1,0 +1,62 @@
+[
+  {
+    "screen": [
+      280,
+      200
+    ],
+    "panel": [
+      280,
+      192
+    ],
+    "navAdminGap": 18,
+    "closeInside": true,
+    "contentPaddingAfterNav": 8,
+    "categoryContentWidth": 180,
+    "categoryRailInside": true
+  },
+  {
+    "screen": [
+      320,
+      200
+    ],
+    "panel": [
+      312,
+      192
+    ],
+    "navAdminGap": 18,
+    "closeInside": true,
+    "contentPaddingAfterNav": 8,
+    "categoryContentWidth": 212,
+    "categoryRailInside": true
+  },
+  {
+    "screen": [
+      427,
+      240
+    ],
+    "panel": [
+      419,
+      232
+    ],
+    "navAdminGap": 58,
+    "closeInside": true,
+    "contentPaddingAfterNav": 8,
+    "categoryContentWidth": 319,
+    "categoryRailInside": true
+  },
+  {
+    "screen": [
+      854,
+      480
+    ],
+    "panel": [
+      460,
+      260
+    ],
+    "navAdminGap": 86,
+    "closeInside": true,
+    "contentPaddingAfterNav": 8,
+    "categoryContentWidth": 360,
+    "categoryRailInside": true
+  }
+]

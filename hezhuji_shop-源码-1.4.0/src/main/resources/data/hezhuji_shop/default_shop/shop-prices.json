@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "items": {
+    "minecraft:apple": {
+      "buyPrice": 12,
+      "sellPrice": 4,
+      "enabled": true
+    },
+    "minecraft:bread": {
+      "buyPrice": 16,
+      "sellPrice": 6,
+      "enabled": true
+    },
+    "minecraft:carrot": {
+      "buyPrice": 6,
+      "sellPrice": 2,
+      "enabled": true
+    },
+    "minecraft:egg": {
+      "buyPrice": 8,
+      "sellPrice": 3,
+      "enabled": true
+    },
+    "minecraft:potato": {
+      "buyPrice": 6,
+      "sellPrice": 2,
+      "enabled": true
+    },
+    "minecraft:wheat": {
+      "buyPrice": 5,
+      "sellPrice": 2,
+      "enabled": true
+    }
+  }
+}
